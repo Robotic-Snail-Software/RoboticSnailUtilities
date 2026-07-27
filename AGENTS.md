@@ -36,7 +36,7 @@ xcodebuild -scheme RoboticSnailUtilities -destination 'platform=iOS Simulator,na
 
 - User-facing default strings are English `LocalizedStringKey`s resolved in the consuming app's main bundle (documented in README). Keep new user-facing defaults overridable via init parameters.
 - Accessibility is part of done: decorative images use `Image(decorative:)` or `.accessibilityHidden(true)`, selected states carry `.isSelected`, custom controls get labels/values/adjustable actions, sizes that sit next to text use `@ScaledMetric`.
-- `CODE_AUDIT.md` is a point-in-time audit snapshot, not a living document.
+- `docs/CODE_AUDIT.md` is a point-in-time audit snapshot, not a living document.
 
 ## Documentation
 
