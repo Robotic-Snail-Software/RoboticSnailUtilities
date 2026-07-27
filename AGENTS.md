@@ -37,3 +37,11 @@ xcodebuild -scheme RoboticSnailUtilities -destination 'platform=iOS Simulator,na
 - User-facing default strings are English `LocalizedStringKey`s resolved in the consuming app's main bundle (documented in README). Keep new user-facing defaults overridable via init parameters.
 - Accessibility is part of done: decorative images use `Image(decorative:)` or `.accessibilityHidden(true)`, selected states carry `.isSelected`, custom controls get labels/values/adjustable actions, sizes that sit next to text use `@ScaledMetric`.
 - `CODE_AUDIT.md` is a point-in-time audit snapshot, not a living document.
+
+## Documentation
+
+- The repository must contain a `docs/` folder at its root, and that folder must be committed to the repository (never gitignored).
+- All project documentation is written in Markdown (`.md`) and lives in `docs/`. When creating a new document — design notes, audits, plans, guides, ADRs — put it in `docs/` rather than at the repository root or beside source files.
+- The only Markdown files that stay at the repository root are the ones tools expect to find there: `AGENTS.md`, `CLAUDE.md`, `README.md`, `LICENSE.md`, `CONTRIBUTING.md`, and similar convention-bound files.
+- Use descriptive filenames, consistent with the documents already in `docs/`.
+- When you move or rename a document, update any links that point to it.
